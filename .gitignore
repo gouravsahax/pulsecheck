@@ -1,0 +1,159 @@
+# ==============================================================================
+# Secrets & Environment Variables
+# ==============================================================================
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.secret
+secrets/
+
+# ==============================================================================
+# Python & Packaging (uv / pip / setuptools)
+# ==============================================================================
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+
+# Distribution / build artifacts
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.conda/
+
+# ==============================================================================
+# Testing, Linting, Type Checking & Coverage
+# ==============================================================================
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.cover
+*.py,cover
+.hypothesis/
+nosetests.xml
+cython_debug/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# ==============================================================================
+# Logs, Databases & Temporary Files
+# ==============================================================================
+logs/
+*.log
+*.pid
+*.seed
+*.pid.lock
+
+*.sqlite
+*.sqlite3
+*.db
+*.db-shm
+*.db-wal
+
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==============================================================================
+# IDEs & Editors
+# ==============================================================================
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+#*#
+.#*
+
+# ==============================================================================
+# Operating Systems
+# ==============================================================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vb.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.TemporaryItems
+
+# Linux
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+# ==============================================================================
+# Frontend / Tooling (if added later)
+# ==============================================================================
+node_modules/
+.terraform/
+*.tfstate
+*.tfstate.*
