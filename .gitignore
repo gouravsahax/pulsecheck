@@ -1,0 +1,213 @@
+# ==============================================================================
+# Environment & Secrets
+# ==============================================================================
+# Matches at any directory depth (e.g. .env, src/pulsecheck/.env)
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+
+# Certificates, keys, and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+secrets.json
+secrets.yaml
+secrets.yml
+
+# ==============================================================================
+# Python
+# ==============================================================================
+__pycache__/
+*.py[codz]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+/build/
+/develop-eggs/
+/dist/
+/downloads/
+/eggs/
+.eggs/
+/lib/
+/lib64/
+/parts/
+/sdist/
+/var/
+/wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Translations
+*.mo
+*.pot
+
+# Profiling & debugging
+*.prof
+*.lprof
+cython_debug/
+
+# ==============================================================================
+# Virtual Environments & Package Managers (uv, venv, pipenv, poetry, conda)
+# ==============================================================================
+.venv/
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+.uv/
+.conda/
+
+# Keep project metadata & lockfiles tracked:
+# !.python-version
+# !uv.lock
+
+# ==============================================================================
+# Testing & Code Coverage
+# ==============================================================================
+.pytest_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache/
+htmlcov/
+cover/
+coverage.xml
+nosetests.xml
+*.cover
+*.py.cover
+*.py,cover
+.hypothesis/
+
+# ==============================================================================
+# Linters, Formatters & Type Checkers
+# ==============================================================================
+.ruff_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.pyright/
+
+# ==============================================================================
+# Databases, Logs & Runtime Files
+# ==============================================================================
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+local_settings.py
+instance/
+
+# Celery
+celerybeat-schedule
+celerybeat-schedule.*
+celerybeat.pid
+
+# ==============================================================================
+# Documentation & Notebooks
+# ==============================================================================
+docs/_build/
+site/
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==============================================================================
+# Docker Local Overrides
+# ==============================================================================
+docker-compose.override.yml
+compose.override.yaml
+
+# ==============================================================================
+# IDEs & Editors
+# ==============================================================================
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+*.code-workspace
+
+# JetBrains / PyCharm
+.idea/
+*.iml
+
+# Vim / Emacs / Sublime / Spyder / Misc
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+*.sublime-project
+*.sublime-workspace
+.spyderproject
+.spyproject
+.ropeproject
+
+# ==============================================================================
+# Temporary & Backup Files
+# ==============================================================================
+*.tmp
+*.temp
+*.bak
+*.orig
+*.rej
+
+# ==============================================================================
+# Operating System Files
+# ==============================================================================
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+.DocumentRevisions-V100
+.fseventsd
+.TemporaryItems
+
+# Linux
+.directory
+.Trash-*
+.nfs*
